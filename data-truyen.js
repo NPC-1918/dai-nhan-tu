@@ -1,8 +1,8 @@
 // Cốt truyện của game: mỗi dòng là một đoạn
-// (đây là cốt truyện mẫu, bạn thay bằng cốt truyện của mình)
+// Mỗi đoạn nằm trong một cặp dấu ngoặc kép, cuối dòng có dấu phẩy
+// (dòng cuối cùng thì không cần dấu phẩy)
+// Nếu trong đoạn có dấu ngoặc kép thì viết \" thay cho "
 var cotTruyen = [
-  "Rất lâu về trước, thế gian chìm trong bóng tối.",
-  "Người ta kể rằng có một kẻ mang tên Đại Nhân Từ, bước đi giữa đêm dài.",
-  "Không ai biết hắn là cứu tinh hay là tai ương.",
-  "Và câu chuyện của bạn bắt đầu từ đây..."
+  "Vừa mở mắt bản thân liền nghe thấy giọng một lão già ông ta nói \"Không ngờ lại tìm thấy....lúc này\"",
+  "Bản thân thần trí không tỉnh táo tiếp túc ngất đi lần nữa....."
 ];
