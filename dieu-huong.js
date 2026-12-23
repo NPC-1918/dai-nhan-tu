@@ -10,11 +10,17 @@ function chuyenTrang(ten) {
   setTimeout(function () {
     document.getElementById('batdau').hidden = true;
     document.getElementById(ten).hidden = false;
+
+    // trang Bắt đầu: cốt truyện hiện ra từ từ
+    if (ten === 'trang-choi') {
+      batDauGhi();
+    }
   }, 900);
 }
 
 // Bấm Quay lại: về màn hình bắt đầu
 function veBatDau() {
+  dungGhi();
   var trang = document.querySelectorAll('.trang');
   for (var i = 0; i < trang.length; i++) {
     trang[i].hidden = true;

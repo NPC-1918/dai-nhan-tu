@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="screen-batdau.css">
   <link rel="stylesheet" href="screen-trang.css">
+  <link rel="stylesheet" href="screen-cottruyen.css">
   <link rel="stylesheet" href="hieu-ung.css">
   <link rel="manifest" href="manifest.json">
 </head>
@@ -22,10 +23,13 @@
     </div>
   </div>
 
-  <!-- Các trang mới (đang để trống) -->
+  <!-- Các trang mới (trang Bắt đầu là cốt truyện, ba trang còn lại đang để trống) -->
   <div class="trang" id="trang-choi" hidden>
-    <h2>Bắt đầu</h2>
-    <p>Trang này đang để trống.</p>
+    <h2>Cốt truyện</h2>
+    <div id="cottruyen"></div>
+    <button class="nut-bo-qua" onclick="hienHetTruyen()">
+      <img src="nut-bo-qua.webp" alt="Bỏ qua cốt truyện">
+    </button>
     <button class="nut-ve" onclick="veBatDau()">
       <img src="nut-quay-lai.webp" alt="Quay lại">
     </button>
@@ -55,6 +59,9 @@
     </button>
   </div>
 
+  <script src="bao-ve.js"></script>
+  <script src="data-truyen.js"></script>
+  <script src="screen-cottruyen.js"></script>
   <script src="dieu-huong.js"></script>
   <script src="screen-batdau.js"></script>
 </body>
