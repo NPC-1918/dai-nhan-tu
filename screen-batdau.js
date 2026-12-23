@@ -1,5 +1,11 @@
 // Các nút tan biến, đổi chỗ cho nhau, lặp đi lặp lại
 function doiCho() {
+  // đang ở trang khác thì chờ, chưa đổi chỗ
+  if (dangChuyen) {
+    setTimeout(doiCho, 2000);
+    return;
+  }
+
   var menu = document.getElementById('menu');
   var nut = menu.querySelectorAll('button');
 
