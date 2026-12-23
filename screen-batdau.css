@@ -1,0 +1,32 @@
+/* Màn hình bắt đầu */
+#batdau {
+  position: fixed;
+  inset: 0;
+  background: #000 url("batdau.webp") center / cover no-repeat;
+}
+
+/* Nhóm 4 nút: xếp cột dọc, nằm bên trái, giữa chiều cao */
+#menu {
+  position: absolute;
+  left: 8vw;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+
+/* Nút: chỉ có chữ, không viền, không nền */
+#menu button {
+  font: inherit;
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  color: #e4e0d4;
+  background: transparent;
+  border: none;
+  padding: 4px 0 8px;
+  border-bottom: 1px solid rgba(228, 224, 212, 0.45);
+  text-shadow: 0 2px 6px #000;
+  text-align: left;
+}

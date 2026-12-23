@@ -1,0 +1,7 @@
+/* Toàn trang vừa khít màn hình, không kéo */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
