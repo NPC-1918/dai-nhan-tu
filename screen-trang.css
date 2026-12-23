@@ -35,9 +35,9 @@
 /* Nút quay lại bằng ảnh: góc trên bên trái */
 .trang .nut-ve {
   position: absolute;
-  top: 12px;
-  left: 16px;
-  width: 72px;
+  top: 4vh;
+  left: 4vw;
+  width: 12vh;
   padding: 0;
   border: none;
   background: transparent;
