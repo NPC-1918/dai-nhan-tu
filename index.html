@@ -6,6 +6,7 @@
   <title>Đại Nhân Từ</title>
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="screen-batdau.css">
+  <link rel="stylesheet" href="screen-trang.css">
   <link rel="stylesheet" href="hieu-ung.css">
   <link rel="manifest" href="manifest.json">
 </head>
@@ -14,13 +15,47 @@
   <!-- Màn hình bắt đầu -->
   <div id="batdau">
     <div id="menu">
-      <button>Bắt đầu</button>
-      <button>Save</button>
-      <button>Load</button>
-      <button>Cài đặt</button>
+      <button onclick="chuyenTrang('trang-choi')">Bắt đầu</button>
+      <button onclick="chuyenTrang('trang-save')">Save</button>
+      <button onclick="chuyenTrang('trang-load')">Load</button>
+      <button onclick="chuyenTrang('trang-caidat')">Cài đặt</button>
     </div>
   </div>
 
+  <!-- Các trang mới (đang để trống) -->
+  <div class="trang" id="trang-choi" hidden>
+    <h2>Bắt đầu</h2>
+    <p>Trang này đang để trống.</p>
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
+    </button>
+  </div>
+
+  <div class="trang" id="trang-save" hidden>
+    <h2>Save</h2>
+    <p>Trang này đang để trống.</p>
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
+    </button>
+  </div>
+
+  <div class="trang" id="trang-load" hidden>
+    <h2>Load</h2>
+    <p>Trang này đang để trống.</p>
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
+    </button>
+  </div>
+
+  <div class="trang" id="trang-caidat" hidden>
+    <h2>Cài đặt</h2>
+    <p>Trang này đang để trống.</p>
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
+    </button>
+  </div>
+
+  <script src="dieu-huong.js"></script>
   <script src="screen-batdau.js"></script>
 </body>
 </html>
