@@ -1,0 +1,46 @@
+/* Màn hình chính: cột tab bên trái, nội dung bên phải */
+.chinh-khung {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 3vw;
+  box-sizing: border-box;
+  padding: 22vh 4vw 6vh 4vw;
+}
+
+/* Cột tab */
+.tab-cot {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 22vw;
+}
+.trang .tab {
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  text-align: left;
+  padding: 6px 0 10px;
+  border: none;
+  border-bottom: 1px solid rgba(228, 224, 212, 0.35);
+  opacity: 0.7;
+  transition: opacity 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.trang .tab.chon {
+  opacity: 1;
+  color: #ffffff;
+  border-bottom-color: #d9c08a;
+}
+
+/* Khung nội dung của tab */
+.tab-noidung {
+  flex: 1;
+  box-sizing: border-box;
+  padding: 16px 24px;
+  border: 1px solid rgba(228, 224, 212, 0.25);
+  background: rgba(255, 255, 255, 0.03);
+}
+.tab-noidung h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  text-align: left;
+}

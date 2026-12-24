@@ -11,7 +11,12 @@ function batDauGhi() {
 // Ghi dần dòng số "dong", đã ghi "chu" chữ
 function ghiDong(dong, chu, luot) {
   if (luot !== luotGhi) return;                 // đã bị dừng thì thôi
-  if (dong >= cotTruyen.length) return;         // hết truyện
+  if (dong >= cotTruyen.length) {               // hết truyện: nghỉ một lát rồi ra màn hình chính
+    setTimeout(function () {
+      if (luot === luotGhi) sangManChinh();
+    }, 2500);
+    return;
+  }
 
   var khung = document.getElementById('cottruyen');
   var chuVan = cotTruyen[dong];
@@ -34,14 +39,7 @@ function dungGhi() {
   luotGhi++;
 }
 
-// Chạm vào khung: hiện hết cốt truyện ngay
-function hienHetTruyen() {
-  luotGhi++;
-  var khung = document.getElementById('cottruyen');
-  khung.innerHTML = '';
-  for (var i = 0; i < cotTruyen.length; i++) {
-    var doan = document.createElement('p');
-    doan.textContent = cotTruyen[i];
-    khung.appendChild(doan);
-  }
+// Bấm nút bỏ qua: sang màn hình chính ngay
+function boQuaTruyen() {
+  sangManChinh();
 }

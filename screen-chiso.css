@@ -37,43 +37,119 @@
   display: none;
 }
 
-/* Khung bảng chỉ số */
+/* Khung bảng chỉ số: chia hai nửa trái và phải */
 #bangchiso .khung {
   position: relative;
-  width: 56vw;
-  box-sizing: border-box;
-  padding: 18px 28px;
+  height: 88vh;
+  aspect-ratio: 1527 / 845;
+  max-width: 92vw;
+  display: grid;
+  grid-template-columns: 46fr 54fr;
+  grid-template-rows: 100%;
   background: rgba(11, 16, 32, 0.96);
   border: 1px solid #c9a96a;
-  text-align: center;
+}
+
+/* Nút đóng: ô vuông nhỏ nhô ra ở góc trên bên phải */
+#bangchiso .nut-dong {
+  position: absolute;
+  right: -9%;
+  top: -5%;
+  width: 9%;
+  min-width: 36px;
+  aspect-ratio: 138 / 116;
+  padding: 0;
+  border: 1px solid #c9a96a;
+  background: rgba(11, 16, 32, 0.96) url("icon-dong.webp") center / 40% no-repeat;
+  transition: opacity 0.2s ease;
+}
+#bangchiso .nut-dong:active {
+  opacity: 0.6;
+}
+
+/* Nửa trái: tiêu đề và danh sách chỉ số */
+.cot-trai {
+  padding: 3% 5%;
+  overflow: hidden;
 }
 #bangchiso h3 {
   margin: 0 0 4px;
-  font-size: 24px;
+  text-align: center;
+  font-size: 22px;
   font-weight: normal;
   letter-spacing: 0.12em;
   color: #d9c08a;
 }
 #thongtin-nhanvat {
-  margin-bottom: 12px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #3a4258;
+  margin-bottom: 10px;
+  text-align: center;
   opacity: 0.8;
 }
-
-/* Danh sách chỉ số: 2 cột */
 #danhsach-chiso {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px 32px;
-  margin-bottom: 14px;
-  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 #danhsach-chiso .dong {
   display: flex;
   justify-content: space-between;
   padding-bottom: 4px;
-  border-bottom: 1px solid rgba(228, 224, 212, 0.2);
+  border-bottom: 1px dotted rgba(228, 224, 212, 0.35);
+}
+
+/* Nửa phải: trên là nhân vật, dưới là túi đồ */
+.cot-phai {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border-left: 2px solid rgba(228, 224, 212, 0.5);
+}
+.khu-nhanvat {
+  position: relative;
+  height: 42%;
+}
+.hinh-nhanvat {
+  position: absolute;
+  left: 0;
+  top: 4%;
+  width: 100%;
+  height: 92%;
+  object-fit: contain;
+}
+.o-do {
+  position: absolute;
+  width: 11%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(228, 224, 212, 0.5);
+  background: rgba(255, 255, 255, 0.04);
+}
+.o1 { left: 18%; top: 30%; }
+.o2 { left: 50%; top: 14%; }
+.o3 { left: 82%; top: 30%; }
+.o4 { left: 30%; top: 70%; }
+.o5 { left: 70%; top: 70%; }
+
+/* Túi đồ: 36 ô, 6 cột x 6 hàng, chỉ phần này kéo lên xuống được */
+#tui-do {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-content: start;
+  gap: 4px;
+  padding: 8px;
+  border-top: 1px solid rgba(228, 224, 212, 0.35);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(228, 224, 212, 0.4) transparent;
+}
+.o-tui {
+  aspect-ratio: 1;
+  border: 1px solid rgba(228, 224, 212, 0.35);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 /* 4 hình thoi ở góc bảng */

@@ -18,6 +18,13 @@ function chuyenTrang(ten) {
   }, 900);
 }
 
+// Hết cốt truyện (hoặc bỏ qua): sang màn hình chính
+function sangManChinh() {
+  dungGhi();
+  document.getElementById('trang-choi').hidden = true;
+  document.getElementById('manhinh-chinh').hidden = false;
+}
+
 // Bấm Quay lại: về màn hình bắt đầu
 function veBatDau() {
   dungGhi();

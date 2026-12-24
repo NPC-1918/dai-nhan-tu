@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="screen-batdau.css">
   <link rel="stylesheet" href="screen-trang.css">
   <link rel="stylesheet" href="screen-cottruyen.css">
+  <link rel="stylesheet" href="screen-chinh.css">
   <link rel="stylesheet" href="screen-chiso.css">
   <link rel="stylesheet" href="hieu-ung.css">
   <link rel="manifest" href="manifest.json">
@@ -24,35 +25,80 @@
     </div>
   </div>
 
-  <!-- Các trang mới (trang Bắt đầu là cốt truyện, ba trang còn lại đang để trống) -->
+  <!-- Trang cốt truyện (nút Bắt đầu) -->
   <div class="trang" id="trang-choi" hidden>
     <h2>Cốt truyện</h2>
     <div id="cottruyen"></div>
+    <button class="nut-bo-qua" onclick="boQuaTruyen()">
+      <img src="nut-bo-qua.webp" alt="Bỏ qua cốt truyện">
+    </button>
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
+    </button>
+  </div>
+
+  <!-- Màn hình chính: chứa các tab sự kiện... -->
+  <div class="trang" id="manhinh-chinh" hidden>
+    <div class="chinh-khung">
+
+      <!-- Cột tab bên trái -->
+      <div class="tab-cot">
+        <button class="tab chon" onclick="chonTab('Sự kiện', this)">Sự kiện</button>
+        <button class="tab" onclick="chonTab('Nhiệm vụ', this)">Nhiệm vụ</button>
+        <button class="tab" onclick="chonTab('Cửa hàng', this)">Cửa hàng</button>
+        <button class="tab" onclick="chonTab('Hành trang', this)">Hành trang</button>
+      </div>
+
+      <!-- Nội dung của tab đang chọn -->
+      <div class="tab-noidung">
+        <h2 id="tieude-tab">Sự kiện</h2>
+        <p>Tab này đang để trống.</p>
+      </div>
+
+    </div>
+
     <button class="nut-avatar" onclick="moChiSo()">
       <img src="avatar.webp" alt="Nhân vật">
     </button>
-    <button class="nut-bo-qua" onclick="hienHetTruyen()">
-      <img src="nut-bo-qua.webp" alt="Bỏ qua cốt truyện">
+    <button class="nut-ve" onclick="veBatDau()">
+      <img src="nut-quay-lai.webp" alt="Quay lại">
     </button>
 
-    <!-- Bảng chỉ số nhân vật -->
+    <!-- Bảng chỉ số nhân vật: trái là chỉ số, phải là túi đồ -->
     <div id="bangchiso" hidden onclick="dongChiSo()">
       <div class="khung" onclick="event.stopPropagation()">
         <span class="goc tl"></span>
         <span class="goc tr"></span>
         <span class="goc bl"></span>
         <span class="goc br"></span>
-        <h3>Chỉ số</h3>
-        <div id="thongtin-nhanvat"></div>
-        <div id="danhsach-chiso"></div>
-        <button onclick="dongChiSo()">Đóng</button>
+
+        <!-- Nút đóng ở góc trên bên phải -->
+        <button class="nut-dong" onclick="dongChiSo()"></button>
+
+        <!-- Nửa trái: chỉ số -->
+        <div class="cot-trai">
+          <h3>Bảng chỉ số</h3>
+          <div id="thongtin-nhanvat"></div>
+          <div id="danhsach-chiso"></div>
+        </div>
+
+        <!-- Nửa phải: phía trên là nhân vật và ô trang bị, phía dưới là túi đồ -->
+        <div class="cot-phai">
+          <div class="khu-nhanvat">
+            <img class="hinh-nhanvat" src="avatar.webp" alt="Nhân vật">
+            <div class="o-do o1"></div>
+            <div class="o-do o2"></div>
+            <div class="o-do o3"></div>
+            <div class="o-do o4"></div>
+            <div class="o-do o5"></div>
+          </div>
+          <div id="tui-do"></div>
+        </div>
       </div>
     </div>
-    <button class="nut-ve" onclick="veBatDau()">
-      <img src="nut-quay-lai.webp" alt="Quay lại">
-    </button>
   </div>
 
+  <!-- Các trang còn lại (đang để trống) -->
   <div class="trang" id="trang-save" hidden>
     <h2>Save</h2>
     <p>Trang này đang để trống.</p>
@@ -82,6 +128,7 @@
   <script src="screen-cottruyen.js"></script>
   <script src="data-chiso.js"></script>
   <script src="screen-chiso.js"></script>
+  <script src="screen-chinh.js"></script>
   <script src="dieu-huong.js"></script>
   <script src="screen-batdau.js"></script>
 </body>

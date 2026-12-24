@@ -19,6 +19,16 @@ function moChiSo() {
     danhSach.appendChild(dong);
   }
 
+  // vẽ các ô của túi đồ (chỉ vẽ một lần)
+  var tui = document.getElementById('tui-do');
+  if (tui.children.length === 0) {
+    for (var k = 0; k < soOTui; k++) {
+      var o = document.createElement('div');
+      o.className = 'o-tui';
+      tui.appendChild(o);
+    }
+  }
+
   document.getElementById('thongtin-nhanvat').textContent = thongTin.ten + ' · ' + thongTin.cap;
   document.getElementById('bangchiso').hidden = false;
 }
