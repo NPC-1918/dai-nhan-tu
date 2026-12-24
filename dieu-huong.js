@@ -21,6 +21,7 @@ function chuyenTrang(ten) {
 // Bấm Quay lại: về màn hình bắt đầu
 function veBatDau() {
   dungGhi();
+  dongChiSo();
   var trang = document.querySelectorAll('.trang');
   for (var i = 0; i < trang.length; i++) {
     trang[i].hidden = true;

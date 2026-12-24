@@ -1,0 +1,91 @@
+/* Avatar tròn nhỏ: góc trên bên phải */
+.trang .nut-avatar {
+  position: absolute;
+  top: 3vh;
+  right: 4vw;
+  width: 13vh;
+  height: 13vh;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(228, 224, 212, 0.55);
+  background: #0f1620;
+  overflow: hidden;
+  transition: opacity 0.2s ease;
+}
+.trang .nut-avatar img {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  display: block;
+  margin: 9%;
+}
+.trang .nut-avatar:active {
+  opacity: 0.6;
+}
+
+/* Nền mờ phía sau bảng chỉ số */
+#bangchiso {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#bangchiso[hidden] {
+  display: none;
+}
+
+/* Khung bảng chỉ số */
+#bangchiso .khung {
+  position: relative;
+  width: 56vw;
+  box-sizing: border-box;
+  padding: 18px 28px;
+  background: rgba(11, 16, 32, 0.96);
+  border: 1px solid #c9a96a;
+  text-align: center;
+}
+#bangchiso h3 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: normal;
+  letter-spacing: 0.12em;
+  color: #d9c08a;
+}
+#thongtin-nhanvat {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #3a4258;
+  opacity: 0.8;
+}
+
+/* Danh sách chỉ số: 2 cột */
+#danhsach-chiso {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 32px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+#danhsach-chiso .dong {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(228, 224, 212, 0.2);
+}
+
+/* 4 hình thoi ở góc bảng */
+.goc {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #5fd4c0;
+  border: 1px solid #c9a96a;
+  transform: rotate(45deg);
+}
+.tl { top: -8px; left: -8px; }
+.tr { top: -8px; right: -8px; }
+.bl { bottom: -8px; left: -8px; }
+.br { bottom: -8px; right: -8px; }

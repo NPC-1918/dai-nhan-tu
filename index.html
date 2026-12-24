@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="screen-batdau.css">
   <link rel="stylesheet" href="screen-trang.css">
   <link rel="stylesheet" href="screen-cottruyen.css">
+  <link rel="stylesheet" href="screen-chiso.css">
   <link rel="stylesheet" href="hieu-ung.css">
   <link rel="manifest" href="manifest.json">
 </head>
@@ -27,9 +28,26 @@
   <div class="trang" id="trang-choi" hidden>
     <h2>Cốt truyện</h2>
     <div id="cottruyen"></div>
+    <button class="nut-avatar" onclick="moChiSo()">
+      <img src="avatar.webp" alt="Nhân vật">
+    </button>
     <button class="nut-bo-qua" onclick="hienHetTruyen()">
       <img src="nut-bo-qua.webp" alt="Bỏ qua cốt truyện">
     </button>
+
+    <!-- Bảng chỉ số nhân vật -->
+    <div id="bangchiso" hidden onclick="dongChiSo()">
+      <div class="khung" onclick="event.stopPropagation()">
+        <span class="goc tl"></span>
+        <span class="goc tr"></span>
+        <span class="goc bl"></span>
+        <span class="goc br"></span>
+        <h3>Chỉ số</h3>
+        <div id="thongtin-nhanvat"></div>
+        <div id="danhsach-chiso"></div>
+        <button onclick="dongChiSo()">Đóng</button>
+      </div>
+    </div>
     <button class="nut-ve" onclick="veBatDau()">
       <img src="nut-quay-lai.webp" alt="Quay lại">
     </button>
@@ -62,6 +80,8 @@
   <script src="bao-ve.js"></script>
   <script src="data-truyen.js"></script>
   <script src="screen-cottruyen.js"></script>
+  <script src="data-chiso.js"></script>
+  <script src="screen-chiso.js"></script>
   <script src="dieu-huong.js"></script>
   <script src="screen-batdau.js"></script>
 </body>
